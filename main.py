@@ -15,7 +15,7 @@ RECIPE = (
     "cook fresh noodles 2 minutes, add soy, sesame oil, soft egg, "
     "spring onion and chilli crisp last."
 )
-CAP_CHARS = 200
+CAP_CHARS = 200  # competition cap, characters, newline excluded
 
 
 def problems(line: str) -> list[str]:
